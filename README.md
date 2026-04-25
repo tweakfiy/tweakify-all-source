@@ -1,13 +1,42 @@
-# Tweakify — Source Repository
+<img width="1120" height="210" alt="Tweakfiy Banner" src="https://github.com/user-attachments/assets/c8fa0cc6-1977-49cc-9e29-8ead58ce835e" />
 
-**Tweaks & Customization Lab**  
-Website: [https://tweakify.com](https://tweakify.com)  
-Support: support@tweakify.com  
-HQ: High Tech Campus, Eindhoven, Netherlands
+# tweakfiy · Tweaks & Customization Lab
+
+**Welcome to the official source repository of [Tweakfiy.com](https://tweakfiy.com/)** — your ultimate destination for high-quality tweaks, mods, scripts, and performance enhancements.
 
 ---
 
-## Repository Structure
+## 🎯 What does Tweakfiy specialize in?
+
+We create and provide exclusive tweaks for:
+
+- 💻 **PCTweaks (Windows / Performance)** — Gaming optimizer, debloat engine, registry optimizer, power & network manager, system monitor, and startup manager.
+- 🎵 **Spictify / Modified Spotify** — Remove ads, enable unlimited skips, unlock premium features, customize UI, and built-in lyrics engine.
+- 🎮 **Cordify / Modified Discord** — Asar patcher, plugin loader, theme manager, voice processor, and Discord RPC engine.
+- 🎙️ **Micify (Windows) / Modified Audio Cleaner** — Core filter engine, parametric EQ, mic presets, and device manager for optimal audio input.
+
+---
+
+## 🧩 About Tweakfiy
+
+Tweakfiy is a tech platform dedicated to:
+
+- Tweaks & mods for apps and systems
+- Performance optimization scripts
+- UI/UX enhancements
+- Open-source customization tools
+
+Our mission: *"Small changes, big impact."*
+
+---
+
+## 📍 Headquarters
+
+`High Tech Campus, Eindhoven, Netherlands — Tweakfiy HQ`
+
+---
+
+## 🚀 Repository Structure
 
 ```
 tweakify/
@@ -55,14 +84,25 @@ tweakify/
 
 ---
 
-## Build Requirements
+## 🔧 Components
+
+| Component | Language | Description |
+|-----------|----------|-------------|
+| 🎵 Spictify  | C++ / C# | Spotify patcher, themes, lyrics |
+| 🎮 Cordify   | C++ / C# | Discord patcher, voice, RPC |
+| 🎙️ Micify    | C++ / C# | Mic processing, EQ, presets |
+| 💻 PCTweaks  | C++ / C# | Gaming, registry, network, power |
+
+---
+
+## ⚙️ Build Requirements
 
 - CMake 3.20+
 - MSVC 2022 or Clang 15+ (Windows)
 - .NET 8 SDK (for C# components)
 - Windows 10/11 SDK
 
-## Build
+## 🛠️ Build
 
 ```bash
 cmake -B build -G "Visual Studio 17 2022" -A x64
@@ -71,15 +111,15 @@ cmake --build build --config Release --target Tweakify_All
 
 ---
 
-## Components
+## 🔗 Connect with us
 
-| Component | Language | Description |
-|-----------|----------|-------------|
-| Spictify  | C++ / C# | Spotify patcher, themes, lyrics |
-| Cordify   | C++ / C# | Discord patcher, voice, RPC |
-| Micify    | C++ / C# | Mic processing, EQ, presets |
-| PCTweaks  | C++ / C# | Gaming, registry, network, power |
+- 🌐 Website: [https://tweakfiy.com/](https://tweakfiy.com/)
+- 📧 Support: [support@tweakfiy.com](mailto:support@tweakfiy.com)
 
 ---
 
-*"Small changes, big impact."* — Tweakify
+## 📌 Note
+
+This repository is the **official source hub** for [Tweakfiy.com](https://tweakfiy.com/). All tweaks shared here are for educational and customization purposes.
+
+> 🛠️ Tweak everything. Tweakfiy.
