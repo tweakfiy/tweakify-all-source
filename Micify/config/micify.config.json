@@ -1,0 +1,58 @@
+{
+  "micify": {
+    "version": "1.3.0",
+    "log_level": "info",
+    "auto_start": true
+  },
+  "device": {
+    "input_device": "default",
+    "output_device": "default",
+    "sample_rate": 48000,
+    "bit_depth": 32,
+    "buffer_size": 512,
+    "channels": 1
+  },
+  "processing": {
+    "enabled": true,
+    "noise_suppression": true,
+    "noise_gate": {
+      "enabled": true,
+      "threshold_db": -40,
+      "attack_ms": 5,
+      "release_ms": 200,
+      "hold_ms": 100
+    },
+    "compressor": {
+      "enabled": true,
+      "threshold_db": -20,
+      "ratio": 3.5,
+      "attack_ms": 8,
+      "release_ms": 100,
+      "knee_db": 6,
+      "makeup_gain_db": 4
+    },
+    "eq": {
+      "enabled": true,
+      "bands": [
+        { "freq": 100, "gain": -3, "q": 0.7, "type": "highpass" },
+        { "freq": 200, "gain": -2, "q": 1.0, "type": "peak" },
+        { "freq": 1000, "gain": 2, "q": 1.0, "type": "peak" },
+        { "freq": 3000, "gain": 3, "q": 0.8, "type": "peak" },
+        { "freq": 8000, "gain": 1, "q": 1.2, "type": "peak" }
+      ]
+    },
+    "de_esser": {
+      "enabled": true,
+      "frequency_hz": 7500,
+      "threshold_db": -15,
+      "ratio": 6
+    },
+    "auto_gain": {
+      "enabled": true,
+      "target_db": -18,
+      "min_gain_db": -12,
+      "max_gain_db": 18
+    }
+  },
+  "active_preset": "Gaming"
+}

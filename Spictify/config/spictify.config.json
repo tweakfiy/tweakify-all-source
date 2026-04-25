@@ -1,0 +1,63 @@
+{
+  "spictify": {
+    "version": "2.4.1",
+    "spotify_path": "auto",
+    "backup_enabled": true,
+    "backup_location": "%APPDATA%\\Spictify\\backups",
+    "log_level": "info",
+    "log_file": "%APPDATA%\\Spictify\\logs\\spictify.log"
+  },
+  "patches": {
+    "remove_ads": true,
+    "remove_audio_ads": true,
+    "remove_banner_ads": true,
+    "remove_upgrade_button": true,
+    "unlock_skips": true,
+    "unlock_seek": true,
+    "unlock_shuffle": true,
+    "unlock_repeat": true,
+    "enable_lyrics": true,
+    "enable_canvas": true,
+    "enable_podcasts": true,
+    "high_quality_audio": true,
+    "bitrate": 320,
+    "normalize_volume": true,
+    "crossfade_ms": 8000
+  },
+  "theme": {
+    "active": "CatppuccinMocha",
+    "custom_css_path": "",
+    "font_family": "Circular, sans-serif",
+    "font_size": 14,
+    "border_radius": 8,
+    "transparency": false,
+    "transparency_amount": 0.85
+  },
+  "plugins": {
+    "enabled": ["LyricsPlus", "PopupLyrics", "KeyboardShortcuts", "HistoryInSidebar"],
+    "lyrics_provider": "Musixmatch",
+    "keyboard_shortcuts": {
+      "play_pause": "Space",
+      "next": "Right",
+      "prev": "Left",
+      "volume_up": "Up",
+      "volume_down": "Down",
+      "mute": "M",
+      "like": "L",
+      "fullscreen": "F11"
+    }
+  },
+  "dns_block": {
+    "enabled": true,
+    "hosts": [
+      "adclick.g.doubleclk.net",
+      "pagead2.googlesyndication.com",
+      "spclient.wg.spotify.com"
+    ]
+  },
+  "update": {
+    "auto_check": true,
+    "channel": "stable",
+    "last_check": null
+  }
+}

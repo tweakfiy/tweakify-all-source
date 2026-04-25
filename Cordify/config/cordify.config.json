@@ -1,0 +1,64 @@
+{
+  "cordify": {
+    "version": "3.1.0",
+    "discord_path": "auto",
+    "inject_on_startup": true,
+    "backup_asar": true,
+    "log_level": "warn"
+  },
+  "patches": {
+    "disable_tracking": true,
+    "disable_analytics": true,
+    "disable_sentry": true,
+    "bypass_update_check": false,
+    "remove_nitro_upsell": true,
+    "unlock_profile_effects": false,
+    "enable_experiments": true,
+    "client_mods": {
+      "better_folders": true,
+      "always_show_member_list": true,
+      "hide_gift_button": true,
+      "hide_wave_button": true,
+      "message_logger": false,
+      "read_all_button": true,
+      "pin_dms": true
+    }
+  },
+  "theme": {
+    "active": "MidnightCarbon",
+    "transparency": false,
+    "custom_css": ""
+  },
+  "plugins": {
+    "enabled": [
+      "BetterMessage",
+      "VoiceEnhancer",
+      "QuickReply",
+      "ImageViewer",
+      "SoundBoard",
+      "UserNotes"
+    ],
+    "settings": {
+      "BetterMessage": {
+        "max_char_count": 4000,
+        "show_char_counter": true,
+        "markdown_shortcuts": true
+      },
+      "VoiceEnhancer": {
+        "noise_gate": -45,
+        "compressor_threshold": -18,
+        "echo_cancel": true,
+        "noise_suppress": true
+      },
+      "ImageViewer": {
+        "zoom_enabled": true,
+        "slideshow_interval": 5000
+      }
+    }
+  },
+  "rpc": {
+    "custom_status_enabled": false,
+    "status_text": "Using Cordify",
+    "show_elapsed": true
+  }
+}

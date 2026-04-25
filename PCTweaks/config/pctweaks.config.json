@@ -1,0 +1,59 @@
+{
+  "pctweaks": {
+    "version": "1.8.3",
+    "log_level": "info",
+    "backup_registry": true,
+    "backup_path": "%USERPROFILE%\\PCTweaks\\backups",
+    "dry_run": false
+  },
+  "gaming": {
+    "power_plan": "Ultimate Performance",
+    "process_priority": "High",
+    "gpu_priority": 8,
+    "disable_fullscreen_optimizations": true,
+    "disable_game_mode": false,
+    "enable_hardware_accelerated_gpu": true,
+    "disable_nagle": true,
+    "disable_tcp_autotuning": false,
+    "timer_resolution_ms": 0.5
+  },
+  "debloat": {
+    "remove_cortana": true,
+    "remove_edge_extras": true,
+    "remove_xbox_app": false,
+    "remove_teams": true,
+    "remove_weather": true,
+    "remove_news": true,
+    "remove_tips": true,
+    "disable_telemetry": true,
+    "disable_ads": true,
+    "disable_suggested_apps": true
+  },
+  "registry": {
+    "mouse_acceleration": false,
+    "search_indexing": false,
+    "prefetch": true,
+    "superfetch": false,
+    "menu_show_delay": 0,
+    "win_animation": false,
+    "font_smoothing": true,
+    "clear_pagefile_on_shutdown": false
+  },
+  "power": {
+    "sleep_timeout_minutes": 0,
+    "display_timeout_minutes": 15,
+    "usb_selective_suspend": false,
+    "pci_express_power_management": "Off",
+    "processor_min_percent": 5,
+    "processor_max_percent": 100,
+    "cooling_policy": "Active"
+  },
+  "network": {
+    "dns_primary": "1.1.1.1",
+    "dns_secondary": "1.0.0.1",
+    "optimize_tcp": true,
+    "disable_throttle": true,
+    "autotuning_level": "normal",
+    "rss_enabled": true
+  }
+}
